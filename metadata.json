@@ -1,0 +1,6 @@
+{
+  "name": "MB Smart Kids",
+  "description": "AI-powered CBSE Grade 1 learning app with interactive games, story lessons, AI tutor, world map, rewards, parent and teacher dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
